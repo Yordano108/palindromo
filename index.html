@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palíndromos</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+    </script>
+    <link rel="shortcut icon" href="./al-reves.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./icons8-69-48.png" type="image/x-icon">
+    <style type="text/tailwindcss">
+        @import "tailwindcss"; 
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-b from-[#06d6a0] via-[#f8ffe5] to-[#06d6a0] flex items-center justify-center min-h-screen font-sans p-4 antialiased">
+
+    <div
+        class="bg-white/60 backdrop-blur-xl p-8 rounded-4xl shadow-[0_20px_50px_rgba(6,214,160,0.3)] w-full max-w-[90vw] md:max-w-xl border-4 border-[#f8ffe5]">
+
+        <h2 class="text-3xl font-black text-[#05664d] mb-7 text-center">Analizador de
+            Palíndromos</h2>
+
+
+        <div class="space-y-6">
+            <div class="relative">
+                <textarea id="frase" rows="3"
+                    class="w-full p-5 bg-[#f8ffe5]/50 rounded-3xl border-3  focus:border-[#06d6a0] outline-none transition-all text-[#05664d] font-medium shadow-sm placeholder-[#05664d]/30"
+                    placeholder="Ej: Yo dono rosas, oro no doy"></textarea>
+            </div>
+
+            <button onclick="verificarPalindromo()"
+                class="w-full bg-[#06d6a0] hover:bg-[#05b386] text-white font-black py-5 rounded-2xl transition-all active:scale-95 shadow-[0_10px_25px_rgba(6,214,160,0.4)] uppercase tracking-widest text-xs">
+                Comprobar
+            </button>
+        </div>
+
+
+        <div id="box"
+            class="mt-8 p-6 rounded-3xl bg-white/40 border border-[#06d6a0]/20 min-h-[120px] flex flex-col items-center justify-center transition-all duration-500">
+            <p id="resultado" class="text-[#05664d]/60 font-medium text-center leading-relaxed italic">
+
+            </p>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
